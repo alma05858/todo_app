@@ -1,0 +1,119 @@
+body {
+  background-image: url("imgs/blomster2.png");
+  background-size: cover;
+  background-position: center;
+}
+
+h1 {
+  margin-top: 40px;
+  text-align: center;
+  font-family: "Gorditas", serif;
+  color: #fe3f7b;
+}
+h2,
+h4 {
+  color: #fe3f7b;
+}
+
+.input {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+button {
+  font-family: "Gorditas", serif;
+}
+.col {
+  font-family: "Gorditas", serif;
+  justify-content: center;
+  display: flex;
+  gap: 200px;
+}
+
+img {
+  width: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+li h4 {
+  margin-left: 5px;
+  flex: 1;
+}
+
+.delete_btn {
+  margin-left: auto;
+
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  border: 2px solid #fe3f7b;
+  border-radius: 15px;
+  position: relative;
+}
+
+input[type="checkbox"]:checked {
+  background-color: #fe3f7b;
+}
+
+input[type="checkbox"]:checked::after {
+  content: "✔";
+  color: white;
+  position: absolute;
+  left: 4px;
+  top: -1px;
+  font-size: 20px;
+}
+
+#todo_txt {
+  padding: 10px 15px;
+  font-size: 0.9rem;
+  border: 2px solid #fe3f7b;
+  border-radius: 8px;
+  width: 230px;
+  height: 15px;
+}
+
+.submit_btn {
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  background-color: #fe3f7b;
+  color: white;
+  border: 1px solid #fe3f7b;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit_btn:hover {
+  background-color: #ff91af;
+}
+
+.priority_select {
+  background-color: white;
+  font-size: 0.9rem;
+  border: 2px solid #fe3f7b;
+  border-radius: 8px;
+  padding: 10px;
+  margin-left: 30px;
+}
